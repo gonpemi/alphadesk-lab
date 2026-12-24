@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>AlphaDesk · Portfolio &amp; AI Trading Terminal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <!-- Sticky Frosted Topbar (getquin-inspired monochrome fintech header) -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M4 17L10 11L14 15L20 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="20" cy="7" r="2.2" fill="#59e184" />
+            </svg>
+          </span>
+          <span class="brand-name">alphadesk</span>
+          <span class="live-pill"><span class="live-dot"></span>PAPER · LIVE</span>
+        </div>
+
+        <nav class="nav-tabs" role="tablist" aria-label="Vistas del escritorio">
+          <button type="button" role="tab" id="tab-btn-crypto" class="nav-tab" aria-selected="true" data-tab="crypto">
+            Resumen &amp; Cripto AI
+          </button>
+          <button type="button" role="tab" id="tab-btn-stocks" class="nav-tab" aria-selected="false" data-tab="stocks">
+            Acciones &amp; Catalizadores
+          </button>
+        </nav>
+
+        <div class="top-actions">
+          <button id="btn-backtest" class="btn btn-subtle" type="button">Backtest 365d</button>
+          <button id="btn-reset" class="btn btn-ghost" type="button" title="Reiniciar cuenta Paper Cripto a 200€">Reset 200€</button>
+          <button id="btn-cycle" class="btn btn-white" type="button">Ejecutar Ciclo</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Minimal Live Market Tape -->
+    <div class="ticker-tape" id="ticker-strip" aria-live="polite">
+      <span class="ticker-item muted">Sincronizando precios reales...</span>
+    </div>
+
+    <main class="shell">
+      <!-- ==================== TAB 1: RESUMEN & CRIPTO AI ==================== -->
+      <div id="tab-crypto" role="tabpanel" aria-labelledby="tab-btn-crypto" class="tab-panel">
+        <div class="panel-stack">
+          <!-- Asymmetric getquin Bento Grid (62% Left / 38% Right) -->
+          <section class="bento-hero" aria-label="Resumen de cartera y asignación">
+            <!-- Left Primary Card: Portfolio Value + Interactive Live Line Chart -->
+            <article class="card card-portfolio">
+              <div class="card-top">
+                <div>
+                  <h2 class="card-title">Cartera &amp; Rendimiento</h2>
+                  <div class="sub-tabs" role="tablist" aria-label="Selector de serie">
+                    <button type="button" role="tab" class="sub-tab" aria-selected="false" data-chart="backtest">Backtest 365d (L/S)</button>
+                    <button type="button" role="tab" class="sub-tab" aria-selected="true" data-chart="paper">Paper Cripto Vivo (30d)</button>
+                    <button type="button" role="tab" class="sub-tab" aria-selected="false" data-chart="aggregated">Agregado (400€)</button>
+                  </div>
+                </div>
+                <div class="chart-meta-right">
+                  <span class="micro-badge" id="chart-context-badge">365d · NY 12–20 UTC</span>
+                </div>
+              </div>
+
+              <div class="hero-metric-row">
+                <div class="balance-display" id="hero-balance">
+                  <span class="currency">€</span><span class="int">222</span><span class="dec">.39</span>
+                </div>
+                <div class="delta-row">
+                  <span class="delta-pill pos" id="hero-delta">↗ +11.20% (+22.39 €)</span>
+                  <span class="muted" id="hero-benchmark">vs Buy &amp; Hold: -53.73%</span>
+                </div>
+              </div>
+
+              <div class="chart-stage">
+                <canvas id="equity-canvas" width="840" height="270" aria-label="Curva de rendimiento"></canvas>
+                <div class="chart-tooltip" id="chart-tooltip" hidden></div>
+              </div>
+
+              <div class="stat-strip">
+                <div class="stat-cell">
+                  <span class="stat-label">Capital Paper Cripto</span>
+                  <strong class="stat-val" id="kpi-equity">200.00 €</strong>
+                  <span class="stat-sub" id="kpi-pnl">+0.00 € (0.00%)</span>
+                </div>
+                <div class="stat-cell">
+                  <span class="stat-label">Caja Libre / Posiciones</span>
+                  <strong class="stat-val" id="kpi-cash">200.00 €</strong>
+                  <span class="stat-sub" id="kpi-open-count">0 / 3 abiertas</span>
+                </div>
+                <div class="stat-cell">
+                  <span class="stat-label">Max Drawdown</span>
+                  <strong class="stat-val" id="kpi-dd">0.00%</strong>
+                  <span class="stat-sub" id="kpi-cb">Circuit Breaker OK</span>
+                </div>
+                <div class="stat-cell">
+                  <span class="stat-label">Profit Factor / Trades</span>
+                  <strong class="stat-val" id="kpi-pf">—</strong>
+                  <span class="stat-sub" id="kpi-bt-meta">Comisiones incluidas</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Right Column: Allocation Donut + Diverging Session Performance Bars -->
+            <div class="bento-right">
+              <article class="card card-allocation">
+                <div class="card-top">
+                  <h2 class="card-title">Asignación</h2>
+                  <div class="sub-tabs compact" role="tablist" aria-label="Vista de asignación">
+                    <button type="button" role="tab" class="sub-tab" aria-selected="true" data-alloc="capital">Capital</button>
+                    <button type="button" role="tab" class="sub-tab" aria-selected="false" data-alloc="smartmoney">Smart Money</button>
+                  </div>
+                </div>
+
+                <div class="donut-layout">
+                  <div class="donut-wrap">
+                    <svg id="allocation-donut" viewBox="0 0 180 180" class="donut-svg" aria-label="Gráfico de asignación"></svg>
+                    <div class="donut-center">
+                      <span class="donut-label" id="donut-label">Valor total</span>
+                      <strong class="donut-value" id="donut-value">400.00 €</strong>
+                    </div>
+                  </div>
+                  <div class="alloc-list" id="alloc-list"></div>
+                </div>
+              </article>
+
+              <article class="card card-perf">
+                <div class="card-top">
+                  <h2 class="card-title">Rendimiento por Sesión UTC</h2>
+                  <span class="muted micro-text" id="wf-pill">Walk-Forward OOS</span>
+                </div>
+                <div class="perf-bars" id="perf-bars"></div>
+                <div class="wf-inline" id="wf-bar">Cargando validación Walk-Forward...</div>
+              </article>
+            </div>
+          </section>
+
+          <!-- 7-Agent Autonomous Pipeline -->
+          <section class="card" aria-labelledby="pipeline-heading">
+            <div class="card-top">
+              <div>
+                <h2 id="pipeline-heading" class="card-title">Pipeline de 7 Agentes IA</h2>
+                <p class="muted micro-text">Arquitectura determinista bidireccional (LONG + SHORT + ADX + Escudo de Noticias)</p>
+              </div>
+              <span class="muted micro-text" id="cycle-meta">Ciclos: 0</span>
+            </div>
+            <div class="pipeline-row">
+              <article class="agent-chip">
+                <div class="agent-head"><span class="agent-num">01</span><span>SCOUT</span><span class="status-dot"></span></div>
+                <p class="agent-msg" id="agent-SCOUT">—</p>
+              </article>
+              <article class="agent-chip">
+                <div class="agent-head"><span class="agent-num">02</span><span>FILTER</span><span class="status-dot"></span></div>
+                <p class="agent-msg" id="agent-FILTER">—</p>
+              </article>
+              <article class="agent-chip">
+                <div class="agent-head"><span class="agent-num">03</span><span>SMART MONEY</span><span class="status-dot"></span></div>
+                <p class="agent-msg" id="agent-SMART_MONEY">—</p>
+              </article>
+              <article class="agent-chip">
+                <div class="agent-head"><span class="agent-num">04</span><span>NEWS SENTINEL</span><span class="status-dot"></span></div>
+                <p class="agent-msg" id="agent-NEWS_SENTINEL">—</p>
+              </article>
+              <article class="agent-chip">
+                <div class="agent-head"><span class="agent-num">05</span><span>ANALYST</span><span class="status-dot"></span></div>
+                <p class="agent-msg" id="agent-ANALYST">—</p>
+              </article>
+              <article class="agent-chip">
+                <div class="agent-head"><span class="agent-num">06</span><span>EXECUTOR</span><span class="status-dot"></span></div>
+                <p class="agent-msg" id="agent-EXECUTOR">—</p>
+              </article>
+              <article class="agent-chip">
+                <div class="agent-head"><span class="agent-num">07</span><span>RISK &amp; LOG</span><span class="status-dot"></span></div>
+                <p class="agent-msg" id="agent-RISK">—</p>
+              </article>
+            </div>
+          </section>
+
+          <!-- Smart Money Radar + News Sentinel -->
+          <section class="two-col">
+            <article class="card" aria-labelledby="sm-heading">
+              <div class="card-top">
+                <div>
+                  <h2 id="sm-heading" class="card-title">Hyperliquid Smart Money</h2>
+                  <p class="muted micro-text" id="sm-meta">Consenso en tiempo real de top traders consistentes</p>
+                </div>
+                <button id="btn-refresh-sm" class="btn btn-subtle btn-sm" type="button">Actualizar</button>
+              </div>
+              <div class="sm-grid" id="sm-grid"></div>
+            </article>
+
+            <article class="card" aria-labelledby="news-heading">
+              <div class="card-top">
+                <div>
+                  <h2 id="news-heading" class="card-title">News Sentinel · Escudo Macro &amp; Cripto</h2>
+                  <p class="muted micro-text" id="news-meta">Detección en vivo de catalizadores y eventos de riesgo</p>
+                </div>
+                <span class="micro-badge" id="news-alert-badge">NORMAL</span>
+              </div>
+              <div class="news-list" id="crypto-news-list">
+                <div class="muted">Cargando titulares...</div>
+              </div>
+            </article>
+          </section>
+
+          <!-- Session Sweep Full Table -->
+          <section class="card" aria-labelledby="sweep-heading">
+            <div class="card-top">
+              <div>
+                <h2 id="sweep-heading" class="card-title">Matriz de Franjas Horarias UTC (Backtest 365d)</h2>
+                <p class="muted micro-text" id="sweep-meta">Comisiones reales + slippage aplicados en cada operación</p>
+              </div>
+            </div>
+            <div tabindex="0" role="region" aria-labelledby="sweep-heading" class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Franja Horaria (UTC)</th>
+                    <th>Capital Final</th>
+                    <th>Retorno</th>
+                    <th>Max Drawdown</th>
+                    <th>Trades (L/S)</th>
+                    <th>Win Rate</th>
+                    <th>Profit Factor</th>
+                    <th>Comisiones</th>
+                  </tr>
+                </thead>
+                <tbody id="sweep-body">
+                  <tr><td colspan="8" class="muted">Cargando matriz...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Open Positions & Audit Log -->
+          <section class="two-col">
+            <article class="card" aria-labelledby="pos-heading">
+              <div class="card-top">
+                <h2 id="pos-heading" class="card-title">Posiciones Paper Abiertas</h2>
+                <span class="muted micro-text">Máx. 3 simultáneas · Stop ATR activo</span>
+              </div>
+              <div tabindex="0" role="region" aria-labelledby="pos-heading" class="table-wrapper compact-table">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Activo</th>
+                      <th>Lado</th>
+                      <th>Entrada</th>
+                      <th>Actual</th>
+                      <th>Stop ATR</th>
+                      <th>PnL</th>
+                    </tr>
+                  </thead>
+                  <tbody id="open-pos-body">
+                    <tr><td colspan="6" class="muted">Sin posiciones abiertas.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="card" aria-labelledby="log-heading">
+              <div class="card-top">
+                <h2 id="log-heading" class="card-title">Auditoría de Decisiones (Logger)</h2>
+                <select id="log-filter" aria-label="Filtrar logs por agente">
+                  <option value="ALL">Todos los agentes</option>
+                  <option value="SCOUT">SCOUT</option>
+                  <option value="FILTER">FILTER</option>
+                  <option value="SMART_MONEY">SMART_MONEY</option>
+                  <option value="NEWS_SENTINEL">NEWS_SENTINEL</option>
+                  <option value="ANALYST">ANALYST</option>
+                  <option value="EXECUTOR">EXECUTOR</option>
+                  <option value="RISK">RISK</option>
+                  <option value="LOGGER">LOGGER</option>
+                </select>
+              </div>
+              <div class="log-feed" id="log-feed" role="log" aria-live="polite"></div>
+            </article>
+          </section>
+        </div>
+      </div>
+
+      <!-- ==================== TAB 2: ACCIONES & CATALIZADORES ==================== -->
+      <div id="tab-stocks" role="tabpanel" aria-labelledby="tab-btn-stocks" class="tab-panel" hidden>
+        <div class="panel-stack">
+          <section class="stocks-hero">
+            <article class="card">
+              <div class="card-top">
+                <div>
+                  <h2 class="card-title">Cartera Acciones Fraccionadas (Paper)</h2>
+                  <p class="muted micro-text">Inversión temática por demanda en cadena de suministro · 0.10% comisión simulada</p>
+                </div>
+                <button id="btn-refresh-stocks" class="btn btn-white" type="button">Escanear Sectores</button>
+              </div>
+              <div class="stocks-kpi-row">
+                <div>
+                  <div class="balance-display sm" id="stock-balance">
+                    <span class="currency">€</span><span class="int">200</span><span class="dec">.00</span>
+                  </div>
+                  <span class="delta-pill pos" id="stock-pnl">+0.00 € (+0.00%)</span>
+                </div>
+                <div class="stat-strip inline">
+                  <div class="stat-cell">
+                    <span class="stat-label">Caja Libre</span>
+                    <strong class="stat-val" id="stock-cash">200.00 €</strong>
+                  </div>
+                  <div class="stat-cell">
+                    <span class="stat-label">Posiciones</span>
+                    <strong class="stat-val" id="stock-pos-count">0 activas</strong>
+                  </div>
+                  <div class="stat-cell">
+                    <span class="stat-label">Cadenas Vigiladas</span>
+                    <strong class="stat-val">Chips · Baterías · Energía</strong>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </section>
+
+          <section class="sector-grid" id="sector-cards" aria-label="Radar de sectores"></section>
+
+          <section class="card" aria-labelledby="opp-heading">
+            <div class="card-top">
+              <div>
+                <h2 id="opp-heading" class="card-title">Radar de Acciones EEUU · Demanda + Tendencia Técnica</h2>
+                <p class="muted micro-text">Cruza catalizadores reales de noticias con RSI 14 y SMA 50 para evitar compras tarde</p>
+              </div>
+            </div>
+            <div tabindex="0" role="region" aria-labelledby="opp-heading" class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Ticker</th>
+                    <th>Empresa</th>
+                    <th>Precio</th>
+                    <th>20d</th>
+                    <th>RSI</th>
+                    <th>Tendencia</th>
+                    <th>Score</th>
+                    <th>Señal</th>
+                    <th>Operar</th>
+                  </tr>
+                </thead>
+                <tbody id="stock-opp-body">
+                  <tr><td colspan="9" class="muted">Cargando cotizaciones reales...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="card" aria-labelledby="stock-port-heading">
+            <div class="card-top">
+              <h2 id="stock-port-heading" class="card-title">Posiciones Fraccionadas Abiertas</h2>
+              <span class="muted micro-text">Cuenta virtual de 200€ · Cotizaciones reales</span>
+            </div>
+            <div tabindex="0" role="region" aria-labelledby="stock-port-heading" class="table-wrapper compact-table">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Ticker</th>
+                    <th>Sector</th>
+                    <th>Invertido</th>
+                    <th>Entrada</th>
+                    <th>Actual</th>
+                    <th>PnL</th>
+                    <th>Tesis</th>
+                    <th>Acción</th>
+                  </tr>
+                </thead>
+                <tbody id="stock-port-body">
+                  <tr><td colspan="8" class="muted">Sin posiciones todavía. Pulsa «+ 40€» en cualquier acción del radar.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
