@@ -1,0 +1,49 @@
+name: AlphaDesk Paper Trading 24/7
+
+on:
+  schedule:
+    # Runs every 15 minutes in the cloud (no PC needed, no credit card)
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: alphadesk-paper-cycle
+  cancel-in-progress: false
+
+jobs:
+  run-cycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run one 7-agent Paper Trading cycle
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python run_cycle_once.py
+
+      - name: Commit updated paper state, live_state.json and STATUS.md
+        run: |
+          git config user.name "alphadesk-bot"
+          git config user.email "alphadesk-bot@users.noreply.github.com"
+          git add data/paper_desk.db data/live_state.json STATUS.md docs/
+          if git diff --cached --quiet; then
+            echo "Sin cambios en el estado."
+          else
+            git commit -m "chore: update 30-day paper trading cycle"
+            git push
+          fi
