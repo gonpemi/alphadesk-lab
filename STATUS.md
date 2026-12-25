@@ -1,6 +1,6 @@
 # AlphaDesk · Reto 30 Días (Día 1/30)
 
-> Última actualización automática: **2026-12-25 11:29:29 UTC**  
+> Última actualización automática: **2026-12-25 12:05:10 UTC**  
 > Modo: **Paper Trading (sin dinero real)** · Ventana activa UTC: `(12, 20)`
 
 ## Cripto Multi-Agente (Base 200€)
@@ -12,7 +12,7 @@
 | PnL Neto | +0.00 € (+0.00%) |
 | Drawdown Actual | -0.00% |
 | Circuit Breaker | Operativo |
-| Ciclos Ejecutados | 25 |
+| Ciclos Ejecutados | 26 |
 | Trades Cerrados | 0 (Win Rate 0.0%) |
 | Comisiones Simuladas | 0.00 € |
 
@@ -27,15 +27,15 @@ _Sin posiciones abiertas en este momento._
 
 ## Últimas Decisiones de los 7 Agentes
 
+- `[2026-12-25 12:05 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
+- `[2026-12-25 12:05 UTC]` **FILTER** (REJECT): LINKUSDT descartado: Volumen insuficiente (0.02x < 1.15x)
+- `[2026-12-25 12:05 UTC]` **FILTER** (REJECT): AVAXUSDT descartado: Volumen insuficiente (0.13x < 1.15x)
+- `[2026-12-25 12:05 UTC]` **FILTER** (REJECT): DOGEUSDT descartado: Volumen insuficiente (0.01x < 1.15x)
+- `[2026-12-25 12:05 UTC]` **FILTER** (REJECT): XRPUSDT descartado: Volumen insuficiente (0.10x < 1.15x)
+- `[2026-12-25 12:05 UTC]` **FILTER** (REJECT): BNBUSDT descartado: Volumen insuficiente (0.04x < 1.15x)
+- `[2026-12-25 12:05 UTC]` **FILTER** (REJECT): SOLUSDT descartado: Volumen insuficiente (0.03x < 1.15x)
+- `[2026-12-25 12:05 UTC]` **FILTER** (REJECT): ETHUSDT descartado: Volumen insuficiente (0.09x < 1.15x)
+- `[2026-12-25 12:05 UTC]` **FILTER** (REJECT): BTCUSDT descartado: Volumen insuficiente (0.03x < 1.15x)
+- `[2026-12-25 12:05 UTC]` **NEWS_SENTINEL** (INFO): Alerta macro/cripto: NORMAL (sentimiento +0.00, 8 titulares).
+- `[2026-12-25 12:05 UTC]` **SCOUT** (INFO): Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK).
 - `[2026-12-25 11:29 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
-- `[2026-12-25 11:29 UTC]` **FILTER** (REJECT): LINKUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2026-12-25 11:29 UTC]` **FILTER** (REJECT): AVAXUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2026-12-25 11:29 UTC]` **FILTER** (REJECT): DOGEUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2026-12-25 11:29 UTC]` **FILTER** (REJECT): XRPUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2026-12-25 11:29 UTC]` **FILTER** (REJECT): BNBUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2026-12-25 11:29 UTC]` **FILTER** (REJECT): SOLUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2026-12-25 11:29 UTC]` **FILTER** (REJECT): ETHUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2026-12-25 11:29 UTC]` **FILTER** (REJECT): BTCUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2026-12-25 11:29 UTC]` **NEWS_SENTINEL** (INFO): Alerta macro/cripto: NORMAL (sentimiento +0.00, 8 titulares).
-- `[2026-12-25 11:29 UTC]` **SCOUT** (INFO): Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK).
-- `[2026-12-25 10:54 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
