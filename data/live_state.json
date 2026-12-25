@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798233349,
+  "generated_at": 1798235897,
   "challenge": {
     "start_iso": "2026-12-24T18:20:00Z",
     "day": 2,
@@ -52,56 +52,56 @@
       "total_fees": 0.0,
       "daily_halted": false,
       "total_halted": false,
-      "cycles_run": 39,
+      "cycles_run": 40,
       "win_rate_pct": 0.0,
       "closed_trades_count": 0,
-      "updated_at": 1798233342
+      "updated_at": 1798235889
     },
     "prices": {
       "BTCUSDT": {
-        "price": 49456.5,
+        "price": 49738.5,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "ETHUSDT": {
-        "price": 1574.25,
+        "price": 1584.45,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "SOLUSDT": {
-        "price": 60.8505,
+        "price": 61.1915,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "BNBUSDT": {
-        "price": 464.835,
+        "price": 466.585,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "XRPUSDT": {
-        "price": 0.812115,
+        "price": 0.816135,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "DOGEUSDT": {
-        "price": 0.049746,
+        "price": 0.050051,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "AVAXUSDT": {
-        "price": 5.8958,
+        "price": 5.9039,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "LINKUSDT": {
-        "price": 7.838,
+        "price": 7.89455,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
@@ -110,6 +110,83 @@
     "open_positions": [],
     "trade_history": [],
     "agent_logs": [
+      {
+        "id": 1979,
+        "ts": 1798235896,
+        "agent": "ANALYST",
+        "level": "INFO",
+        "message": "Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney)."
+      },
+      {
+        "id": 1978,
+        "ts": 1798235896,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "LINKUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 1977,
+        "ts": 1798235896,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "AVAXUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 1976,
+        "ts": 1798235896,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "DOGEUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 1975,
+        "ts": 1798235896,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "XRPUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 1974,
+        "ts": 1798235896,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "BNBUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 1973,
+        "ts": 1798235896,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "SOLUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 1972,
+        "ts": 1798235896,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "ETHUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 1971,
+        "ts": 1798235896,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "BTCUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 1970,
+        "ts": 1798235896,
+        "agent": "NEWS_SENTINEL",
+        "level": "INFO",
+        "message": "Alerta macro/cripto: NORMAL (sentimiento +0.00, 8 titulares)."
+      },
+      {
+        "id": 1969,
+        "ts": 1798235896,
+        "agent": "SCOUT",
+        "level": "INFO",
+        "message": "Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK)."
+      },
       {
         "id": 1968,
         "ts": 1798233348,
@@ -452,83 +529,6 @@
         "agent": "FILTER",
         "level": "REJECT",
         "message": "XRPUSDT descartado: Volumen insuficiente (0.32x < 1.15x)"
-      },
-      {
-        "id": 1919,
-        "ts": 1798223758,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "BNBUSDT descartado: Mercado lateral (ADX 17.7 < 20)"
-      },
-      {
-        "id": 1918,
-        "ts": 1798223758,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "SOLUSDT descartado: Volumen insuficiente (0.24x < 1.15x)"
-      },
-      {
-        "id": 1917,
-        "ts": 1798223758,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "ETHUSDT descartado: Volumen insuficiente (0.41x < 1.15x)"
-      },
-      {
-        "id": 1916,
-        "ts": 1798223758,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "BTCUSDT descartado: Volumen insuficiente (0.27x < 1.15x)"
-      },
-      {
-        "id": 1915,
-        "ts": 1798223758,
-        "agent": "NEWS_SENTINEL",
-        "level": "INFO",
-        "message": "Alerta macro/cripto: NORMAL (sentimiento +0.00, 8 titulares)."
-      },
-      {
-        "id": 1914,
-        "ts": 1798223758,
-        "agent": "SCOUT",
-        "level": "INFO",
-        "message": "Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK)."
-      },
-      {
-        "id": 1913,
-        "ts": 1798221470,
-        "agent": "ANALYST",
-        "level": "INFO",
-        "message": "Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney)."
-      },
-      {
-        "id": 1912,
-        "ts": 1798221470,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "LINKUSDT descartado: Mercado lateral (ADX 18.2 < 20)"
-      },
-      {
-        "id": 1911,
-        "ts": 1798221470,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "AVAXUSDT descartado: Volumen insuficiente (0.71x < 1.15x)"
-      },
-      {
-        "id": 1910,
-        "ts": 1798221470,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "DOGEUSDT descartado: Mercado lateral (ADX 18.9 < 20)"
-      },
-      {
-        "id": 1909,
-        "ts": 1798221470,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "XRPUSDT descartado: Volumen insuficiente (0.37x < 1.15x)"
       }
     ],
     "equity_history": [
@@ -691,30 +691,34 @@
       {
         "ts": 1798233342000,
         "equity": 200.0
+      },
+      {
+        "ts": 1798235889000,
+        "equity": 200.0
       }
     ]
   },
   "smart_money": {
     "status": "ok",
     "source": "hyperliquid-mainnet",
-    "timestamp": 1798233347,
+    "timestamp": 1798235895,
     "traders_scanned": 15,
     "assets": {
       "BTC": {
-        "bias": "NEUTRAL",
-        "consensus_score": -0.011,
-        "long_traders": 2,
-        "short_traders": 2,
-        "long_notional_usd": 4898798.3,
-        "short_notional_usd": 593952.71,
-        "conviction": "LOW"
+        "bias": "BULLISH",
+        "consensus_score": 0.485,
+        "long_traders": 3,
+        "short_traders": 1,
+        "long_notional_usd": 5175213.33,
+        "short_notional_usd": 514418.45,
+        "conviction": "MEDIUM"
       },
       "ETH": {
         "bias": "NEUTRAL",
         "consensus_score": 1.0,
         "long_traders": 1,
         "short_traders": 0,
-        "long_notional_usd": 102087.93,
+        "long_notional_usd": 103414.26,
         "short_notional_usd": 0.0,
         "conviction": "LOW"
       },
@@ -881,9 +885,9 @@
         "month_roi_pct": 301.6,
         "coin": "BTC",
         "side": "LONG",
-        "notional_usd": 3415118.3,
+        "notional_usd": 3434453.33,
         "entry_px": 47112.7,
-        "unrealized_pnl": 161808.02,
+        "unrealized_pnl": 181143.05,
         "leverage": 10.0
       },
       {
@@ -891,9 +895,9 @@
         "month_roi_pct": 1119.29,
         "coin": "BTC",
         "side": "LONG",
-        "notional_usd": 1483680.0,
+        "notional_usd": 1492080.0,
         "entry_px": 49508.2,
-        "unrealized_pnl": -1568.18,
+        "unrealized_pnl": 6831.82,
         "leverage": 40.0
       },
       {
@@ -901,36 +905,36 @@
         "month_roi_pct": 211.42,
         "coin": "BTC",
         "side": "SHORT",
-        "notional_usd": 511522.42,
+        "notional_usd": 514418.45,
         "entry_px": 49274.8,
-        "unrealized_pnl": -1873.43,
+        "unrealized_pnl": -4769.47,
         "leverage": 8.0
+      },
+      {
+        "trader": "0x220e...eff9",
+        "month_roi_pct": 271.83,
+        "coin": "BTC",
+        "side": "LONG",
+        "notional_usd": 248680.0,
+        "entry_px": 49822.3,
+        "unrealized_pnl": -431.61,
+        "leverage": 20.0
       },
       {
         "trader": "0x220e...eff9",
         "month_roi_pct": 271.83,
         "coin": "ETH",
         "side": "LONG",
-        "notional_usd": 102087.93,
-        "entry_px": 1525.34,
-        "unrealized_pnl": 3172.24,
-        "leverage": 20.0
-      },
-      {
-        "trader": "0x220e...eff9",
-        "month_roi_pct": 271.83,
-        "coin": "BTC",
-        "side": "SHORT",
-        "notional_usd": 82430.29,
-        "entry_px": 49980.5,
-        "unrealized_pnl": 874.37,
+        "notional_usd": 103414.26,
+        "entry_px": 1525.71,
+        "unrealized_pnl": 3830.37,
         "leverage": 20.0
       }
     ]
   },
   "news": {
     "status": "ok",
-    "timestamp": 1798233348,
+    "timestamp": 1798235896,
     "alert_level": "NORMAL",
     "sentiment_score": 0.0,
     "veto_longs": false,
@@ -952,18 +956,18 @@
         "matched_keywords": []
       },
       {
-        "title": "Solana Price Forecast — SOL-USD ($55.33) $62 Upside Target on 30% Faster Disinflation and a $52 Floor - TradingNEWS",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFZEVGNMTEJSRnBHdjdzcG9TeFJIMDQ2ZUxyZUFuRHBkTDdrUmROcHd4WTdMVGVtejl0cE9lVVU1c0JmaWtVOTc1ZUFvZUNzTVJBVXpoM1VtUFRYd0Q4ZzdDb0pOUkZBemc3QVo5aDhmWVJHYW5LOXpZUzFWdG5xWUZvYXhxeE1RRGxUTmRHdGhWZF9sMnM3NnpxYy1JNHlHcGtSYjdkY1RNWFM4Q1kyeGJWb1g4YWNRRl81N1B3?oc=5",
-        "pub_date": "Fri, 18 Dec 2026 21:30:41 GMT",
-        "source": "TradingNEWS",
-        "sentiment": "NEUTRAL",
-        "matched_keywords": []
-      },
-      {
         "title": "S&P 500’s Narrow Rally Faces Fresh Tests From CPI, Bank Earnings: 3 Charts To Watch This Week - Stocktwits",
         "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMXFmYXBHcHJSZ1U1UmE3U1dSUjhqUjJsd19sdzVvdm5UWHdKZDQxQWdvdElnX2JvTUx1dEFZcXVqV29mQmxfTkFHZmpVcEdVUWtHQUo1ZW81MDc3NGpjbVNwMllMSzFDTG40OElZZ3FvZ2VCQmxYSnBHZ1Z0WGlRN2hqVlJjU05VV0RjZGRaR01RUFp6bmoxM3pXS1RrRGJRSnB5LUZJRVVMMWh0Um43NXhGYnplT05PZE4wWG5QdXY5X3hrZVhQbl9qTmxGUENZSEhENEY1QzM5cjdSVU5oSXNYanltMDc1Z29GY1Bn?oc=5",
         "pub_date": "Sun, 20 Dec 2026 13:16:03 GMT",
         "source": "Stocktwits",
+        "sentiment": "NEUTRAL",
+        "matched_keywords": []
+      },
+      {
+        "title": "Solana Price Forecast: SOL at $59.34, $64.76 Target in Play - TradingNEWS",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnN4dUNIcTJXV3JaeFVzZ1hKUUc2MFNycGRmcmFiNHplMkpCOGpXSDZMVlhOY3NsYWVaeERHalUwZE5FMDl0b25QNTBXcElnQVdiMFhpMnZUYTVHQXhidG1YMjNLaWU2Q0Vfdzd5QkRGN3Nld29lcWhES181SmVXNll2T0NuRXdyV2xVWmtXYWxUNFNINXl0SmVjYm5OOXpWOXBfSUZra1E2S0k?oc=5",
+        "pub_date": "Wed, 23 Dec 2026 21:36:34 GMT",
+        "source": "TradingNEWS",
         "sentiment": "NEUTRAL",
         "matched_keywords": []
       },
@@ -984,9 +988,9 @@
         "matched_keywords": []
       },
       {
-        "title": "Solana Price Forecast: SOL at $59.34, $64.76 Target in Play - TradingNEWS",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnN4dUNIcTJXV3JaeFVzZ1hKUUc2MFNycGRmcmFiNHplMkpCOGpXSDZMVlhOY3NsYWVaeERHalUwZE5FMDl0b25QNTBXcElnQVdiMFhpMnZUYTVHQXhidG1YMjNLaWU2Q0Vfdzd5QkRGN3Nld29lcWhES181SmVXNll2T0NuRXdyV2xVWmtXYWxUNFNINXl0SmVjYm5OOXpWOXBfSUZra1E2S0k?oc=5",
-        "pub_date": "Wed, 23 Dec 2026 21:36:34 GMT",
+        "title": "XRP Price Forecast — XRP-USD ($0.7637) $0.83 Upside Target on Q1 Quantum Vote and Stalled ETF Outflows - TradingNEWS",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTndCZXVJdjZsaGdob3l4QVdJNlRjQVREZ3NqcVlsZVBrRjA2SU1jd1Ftd3E5Mzg0YmVoYTlpblk5OXpOaXdxV2J3R3h3Q2MxOGlEemNyZ2NsejFwOGMxVzIydmxWckZ5eG1EcUtSdnhiZDBZT0dMYTdmMWY0TFpVUy1qbTdwVkw1dmw4cEx2cmYxajRMZ2xOd1phUlVYaGpwd3hzM0JTS3NWRTVqdFVBYUhuMUp5djhIMXcxamhkWQ?oc=5",
+        "pub_date": "Wed, 23 Dec 2026 18:06:13 GMT",
         "source": "TradingNEWS",
         "sentiment": "NEUTRAL",
         "matched_keywords": []
@@ -1003,7 +1007,7 @@
   },
   "stocks": {
     "status": "ok",
-    "timestamp": 1798233349,
+    "timestamp": 1798235897,
     "sectors": [
       {
         "id": "CHIPS_AI",
