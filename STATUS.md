@@ -1,6 +1,6 @@
 # AlphaDesk · Reto 30 Días (Día 2/30)
 
-> Última actualización automática: **2026-12-26 16:47:58 UTC**  
+> Última actualización automática: **2026-12-26 17:20:58 UTC**  
 > Modo: **Paper Trading (sin dinero real)** · Ventana activa UTC: `(12, 20)`
 
 ## Cripto Multi-Agente (Base 200€)
@@ -12,7 +12,7 @@
 | PnL Neto | +0.00 € (+0.00%) |
 | Drawdown Actual | -0.00% |
 | Circuit Breaker | Operativo |
-| Ciclos Ejecutados | 69 |
+| Ciclos Ejecutados | 70 |
 | Trades Cerrados | 0 (Win Rate 0.0%) |
 | Comisiones Simuladas | 0.00 € |
 
@@ -27,15 +27,15 @@ _Sin posiciones abiertas en este momento._
 
 ## Últimas Decisiones de los 7 Agentes
 
+- `[2026-12-26 17:20 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
+- `[2026-12-26 17:20 UTC]` **FILTER** (REJECT): LINKUSDT descartado: Mercado lateral (ADX 19.9 < 20)
+- `[2026-12-26 17:20 UTC]` **FILTER** (REJECT): AVAXUSDT descartado: Volumen insuficiente (0.58x < 1.15x)
+- `[2026-12-26 17:20 UTC]` **FILTER** (REJECT): DOGEUSDT descartado: Volumen insuficiente (0.46x < 1.15x)
+- `[2026-12-26 17:20 UTC]` **FILTER** (REJECT): XRPUSDT descartado: Volumen insuficiente (0.32x < 1.15x)
+- `[2026-12-26 17:20 UTC]` **FILTER** (REJECT): BNBUSDT descartado: Mercado lateral (ADX 10.7 < 20)
+- `[2026-12-26 17:20 UTC]` **FILTER** (REJECT): SOLUSDT descartado: Volumen insuficiente (0.38x < 1.15x)
+- `[2026-12-26 17:20 UTC]` **FILTER** (REJECT): ETHUSDT descartado: Mercado lateral (ADX 10.9 < 20)
+- `[2026-12-26 17:20 UTC]` **FILTER** (REJECT): BTCUSDT descartado: Mercado lateral (ADX 13.3 < 20)
+- `[2026-12-26 17:20 UTC]` **NEWS_SENTINEL** (INFO): Alerta macro/cripto: NORMAL (sentimiento +0.00, 0 titulares).
+- `[2026-12-26 17:20 UTC]` **SCOUT** (INFO): Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK).
 - `[2026-12-26 16:47 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
-- `[2026-12-26 16:47 UTC]` **FILTER** (REJECT): LINKUSDT descartado: Mercado lateral (ADX 19.9 < 20)
-- `[2026-12-26 16:47 UTC]` **FILTER** (REJECT): AVAXUSDT descartado: Volumen insuficiente (0.43x < 1.15x)
-- `[2026-12-26 16:47 UTC]` **FILTER** (REJECT): DOGEUSDT descartado: Volumen insuficiente (0.20x < 1.15x)
-- `[2026-12-26 16:47 UTC]` **FILTER** (REJECT): XRPUSDT descartado: Volumen insuficiente (0.34x < 1.15x)
-- `[2026-12-26 16:47 UTC]` **FILTER** (REJECT): BNBUSDT descartado: Mercado lateral (ADX 10.9 < 20)
-- `[2026-12-26 16:47 UTC]` **FILTER** (REJECT): SOLUSDT descartado: Volumen insuficiente (0.55x < 1.15x)
-- `[2026-12-26 16:47 UTC]` **FILTER** (REJECT): ETHUSDT descartado: Mercado lateral (ADX 11.7 < 20)
-- `[2026-12-26 16:47 UTC]` **FILTER** (REJECT): BTCUSDT descartado: Mercado lateral (ADX 14.3 < 20)
-- `[2026-12-26 16:47 UTC]` **NEWS_SENTINEL** (INFO): Alerta macro/cripto: NORMAL (sentimiento +0.00, 8 titulares).
-- `[2026-12-26 16:47 UTC]` **SCOUT** (INFO): Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK).
-- `[2026-12-26 16:14 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
