@@ -246,8 +246,9 @@ def fetch_ohlcv(
             )
             cached = [Candle(*row) for row in cur.fetchall()]
             expected_bars = int((end_ms - start_ms) / step)
-            # Use cache if >= 94% coverage and recent within 3 bars
-            if cached and len(cached) >= expected_bars * 0.94 and (end_ms - cached[-1].timestamp_ms) <= step * 3:
+            # Use cache if >= 94% coverage and the latest COMPLETED candle is already cached
+            last_closed_open_ms = end_ms - step
+            if cached and len(cached) >= expected_bars * 0.94 and cached[-1].timestamp_ms >= last_closed_open_ms:
                 return cached, "sqlite-cache"
 
         # Fetch missing/fresh data from real public exchanges
