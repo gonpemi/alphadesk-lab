@@ -175,7 +175,7 @@ class PaperTradingDesk:
         candles_map = {}
         for sym in self.symbols:
             try:
-                candles, _src = fetch_ohlcv(sym, interval="1h", days=14)
+                candles, _src = fetch_ohlcv(sym, interval="1h", days=14, force_refresh=True)
                 candles_map[sym] = candles
             except Exception:
                 continue
@@ -346,7 +346,12 @@ class PaperTradingDesk:
                 if len(candles) < self.cfg.ema_trend + 5:
                     continue
                 ind = compute_indicators(candles, self.cfg)
+                now_ms = int(time.time() * 1000)
                 idx = len(candles) - 1
+                # Always evaluate the last COMPLETED 1h candle so volume matches the 20-bar MA
+                # and live execution matches the backtester 1:1 (no partial-hour volume distortion).
+                if idx >= 1 and (candles[idx].timestamp_ms + 3_600_000) > now_ms:
+                    idx -= 1
                 side, tech_score, reason = evaluate_entry_signal(idx, candles[idx], ind, self.cfg)
 
                 if side is None:
