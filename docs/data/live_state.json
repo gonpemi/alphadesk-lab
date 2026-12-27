@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798393075,
+  "generated_at": 1798394971,
   "challenge": {
     "start_iso": "2026-12-24T18:20:00Z",
     "day": 3,
@@ -52,56 +52,56 @@
       "total_fees": 0.0,
       "daily_halted": false,
       "total_halted": false,
-      "cycles_run": 108,
+      "cycles_run": 109,
       "win_rate_pct": 0.0,
       "closed_trades_count": 0,
-      "updated_at": 1798393068
+      "updated_at": 1798394964
     },
     "prices": {
       "BTCUSDT": {
-        "price": 49906.5,
+        "price": 50125.5,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "ETHUSDT": {
-        "price": 1597.15,
+        "price": 1606.85,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "SOLUSDT": {
-        "price": 60.5355,
+        "price": 60.9965,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "BNBUSDT": {
-        "price": 468.98,
+        "price": 471.395,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "XRPUSDT": {
-        "price": 0.801085,
+        "price": 0.806315,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "DOGEUSDT": {
-        "price": 0.048654,
+        "price": 0.049051,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "AVAXUSDT": {
-        "price": 5.7702,
+        "price": 5.8127,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "LINKUSDT": {
-        "price": 7.84515,
+        "price": 7.89835,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
@@ -110,6 +110,83 @@
     "open_positions": [],
     "trade_history": [],
     "agent_logs": [
+      {
+        "id": 2738,
+        "ts": 1798394970,
+        "agent": "ANALYST",
+        "level": "INFO",
+        "message": "Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney)."
+      },
+      {
+        "id": 2737,
+        "ts": 1798394970,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "LINKUSDT descartado: Mercado lateral (ADX 14.4 < 20)"
+      },
+      {
+        "id": 2736,
+        "ts": 1798394970,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "AVAXUSDT descartado: Mercado lateral (ADX 16.2 < 20)"
+      },
+      {
+        "id": 2735,
+        "ts": 1798394970,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "DOGEUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50"
+      },
+      {
+        "id": 2734,
+        "ts": 1798394970,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "XRPUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50"
+      },
+      {
+        "id": 2733,
+        "ts": 1798394970,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "BNBUSDT descartado: Mercado lateral (ADX 11.8 < 20)"
+      },
+      {
+        "id": 2732,
+        "ts": 1798394970,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "SOLUSDT descartado: Mercado lateral (ADX 15.5 < 20)"
+      },
+      {
+        "id": 2731,
+        "ts": 1798394970,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "ETHUSDT descartado: Mercado lateral (ADX 17.4 < 20)"
+      },
+      {
+        "id": 2730,
+        "ts": 1798394970,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "BTCUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50"
+      },
+      {
+        "id": 2729,
+        "ts": 1798394970,
+        "agent": "NEWS_SENTINEL",
+        "level": "INFO",
+        "message": "Alerta macro/cripto: NORMAL (sentimiento +0.00, 8 titulares)."
+      },
+      {
+        "id": 2728,
+        "ts": 1798394970,
+        "agent": "SCOUT",
+        "level": "INFO",
+        "message": "Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK)."
+      },
       {
         "id": 2727,
         "ts": 1798393074,
@@ -452,83 +529,6 @@
         "agent": "FILTER",
         "level": "REJECT",
         "message": "XRPUSDT descartado: Volumen insuficiente (1.04x < 1.15x)"
-      },
-      {
-        "id": 2678,
-        "ts": 1798385140,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "BNBUSDT descartado: Mercado lateral (ADX 13.2 < 20)"
-      },
-      {
-        "id": 2677,
-        "ts": 1798385140,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "SOLUSDT descartado: Mercado lateral (ADX 17.2 < 20)"
-      },
-      {
-        "id": 2676,
-        "ts": 1798385140,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "ETHUSDT descartado: Mercado lateral (ADX 18.2 < 20)"
-      },
-      {
-        "id": 2675,
-        "ts": 1798385140,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "BTCUSDT descartado: Mercado lateral (ADX 18.3 < 20)"
-      },
-      {
-        "id": 2674,
-        "ts": 1798385140,
-        "agent": "NEWS_SENTINEL",
-        "level": "INFO",
-        "message": "Alerta macro/cripto: NORMAL (sentimiento +0.00, 8 titulares)."
-      },
-      {
-        "id": 2673,
-        "ts": 1798385140,
-        "agent": "SCOUT",
-        "level": "INFO",
-        "message": "Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK)."
-      },
-      {
-        "id": 2672,
-        "ts": 1798383463,
-        "agent": "ANALYST",
-        "level": "INFO",
-        "message": "Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney)."
-      },
-      {
-        "id": 2671,
-        "ts": 1798383463,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "LINKUSDT descartado: Mercado lateral (ADX 18.3 < 20)"
-      },
-      {
-        "id": 2670,
-        "ts": 1798383463,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "AVAXUSDT descartado: Mercado lateral (ADX 19.3 < 20)"
-      },
-      {
-        "id": 2669,
-        "ts": 1798383463,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "DOGEUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50"
-      },
-      {
-        "id": 2668,
-        "ts": 1798383463,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "XRPUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50"
       }
     ],
     "equity_history": [
@@ -967,22 +967,26 @@
       {
         "ts": 1798393068000,
         "equity": 200.0
+      },
+      {
+        "ts": 1798394964000,
+        "equity": 200.0
       }
     ]
   },
   "smart_money": {
     "status": "ok",
     "source": "hyperliquid-mainnet",
-    "timestamp": 1798393072,
+    "timestamp": 1798394968,
     "traders_scanned": 15,
     "assets": {
       "BTC": {
         "bias": "NEUTRAL",
-        "consensus_score": 0.026,
+        "consensus_score": 0.228,
         "long_traders": 3,
-        "short_traders": 3,
-        "long_notional_usd": 4988884.32,
-        "short_notional_usd": 3077631.3,
+        "short_traders": 2,
+        "long_notional_usd": 5261639.15,
+        "short_notional_usd": 2938036.36,
         "conviction": "LOW"
       },
       "ETH": {
@@ -990,7 +994,7 @@
         "consensus_score": 1.0,
         "long_traders": 1,
         "short_traders": 0,
-        "long_notional_usd": 145735.53,
+        "long_notional_usd": 147133.28,
         "short_notional_usd": 0.0,
         "conviction": "LOW"
       },
@@ -1000,7 +1004,7 @@
         "long_traders": 0,
         "short_traders": 1,
         "long_notional_usd": 0.0,
-        "short_notional_usd": 205894.06,
+        "short_notional_usd": 207448.43,
         "conviction": "LOW"
       },
       "BNB": {
@@ -1063,17 +1067,17 @@
       {
         "address": "0x753998bd5c477cd006fdeb67c5f402539ae95384",
         "display_name": "0x7539...5384",
-        "account_value": 181295.62,
-        "month_roi": 823.37,
-        "month_pnl": 179495.49,
-        "week_roi": 106.95,
-        "all_time_roi": 632.96,
-        "consistency_score": 171.09
+        "account_value": 178444.43,
+        "month_roi": 810.29,
+        "month_pnl": 176644.3,
+        "week_roi": 81.43,
+        "all_time_roi": 622.58,
+        "consistency_score": 171.07
       },
       {
         "address": "0x039bb8043e44f5d3f34bca1e927869d59e6fc61d",
         "display_name": "0x039b...c61d",
-        "account_value": 295758.85,
+        "account_value": 295758.86,
         "month_roi": 492.77,
         "month_pnl": 1908183.25,
         "week_roi": 42.99,
@@ -1083,62 +1087,62 @@
       {
         "address": "0x220e852c101f27df9e1037b578a59d634cedeff9",
         "display_name": "0x220e...eff9",
-        "account_value": 276433.83,
-        "month_roi": 302.21,
-        "month_pnl": 208640.23,
-        "week_roi": 39.06,
-        "all_time_roi": 500.89,
-        "consistency_score": 168.38
-      },
-      {
-        "address": "0xbf732ea04197942783e34730ed6e0f6099575d58",
-        "display_name": "0xbf73...5d58",
-        "account_value": 454826.33,
-        "month_roi": 230.51,
-        "month_pnl": 1471519.8,
-        "week_roi": 69.51,
-        "all_time_roi": 465.47,
-        "consistency_score": 167.55
+        "account_value": 275495.32,
+        "month_roi": 300.86,
+        "month_pnl": 207710.64,
+        "week_roi": 40.87,
+        "all_time_roi": 499.35,
+        "consistency_score": 168.82
       },
       {
         "address": "0x4a001af8ad4e0769ca048b65255aa18e02c5eb7e",
         "display_name": "0x4a00...eb7e",
-        "account_value": 176656.4,
-        "month_roi": 475.73,
-        "month_pnl": 177206.89,
-        "week_roi": 56.57,
-        "all_time_roi": 475.73,
-        "consistency_score": 167.42
+        "account_value": 178030.65,
+        "month_roi": 479.42,
+        "month_pnl": 178581.14,
+        "week_roi": 68.0,
+        "all_time_roi": 479.42,
+        "consistency_score": 167.98
+      },
+      {
+        "address": "0xbf732ea04197942783e34730ed6e0f6099575d58",
+        "display_name": "0xbf73...5d58",
+        "account_value": 453534.58,
+        "month_roi": 230.31,
+        "month_pnl": 1470228.04,
+        "week_roi": 58.59,
+        "all_time_roi": 465.45,
+        "consistency_score": 167.54
       },
       {
         "address": "0x554a50f739472a34bdbdb9406b680a1b651cea88",
         "display_name": "0x554a...ea88",
-        "account_value": 62045.94,
-        "month_roi": 237.46,
-        "month_pnl": 43659.56,
-        "week_roi": 38.19,
+        "account_value": 62160.39,
+        "month_roi": 238.08,
+        "month_pnl": 43774.01,
+        "week_roi": 38.57,
         "all_time_roi": 44337.3,
-        "consistency_score": 166.83
+        "consistency_score": 166.94
       },
       {
         "address": "0xb7658d7c63b6c1fc7254fe9402a95d044db70dbc",
         "display_name": "0xb765...0dbc",
-        "account_value": 1117538.87,
-        "month_roi": 330.29,
-        "month_pnl": 172059.52,
-        "week_roi": 11.64,
-        "all_time_roi": 496.07,
-        "consistency_score": 164.61
+        "account_value": 1121781.45,
+        "month_roi": 333.35,
+        "month_pnl": 173654.78,
+        "week_roi": 12.07,
+        "all_time_roi": 497.1,
+        "consistency_score": 164.92
       },
       {
         "address": "0x91fd6db0942ae997db40f0b42049714adb359841",
         "display_name": "0x91fd...9841",
-        "account_value": 436206.26,
-        "month_roi": 178.55,
-        "month_pnl": 305235.74,
-        "week_roi": 45.93,
-        "all_time_roi": 1037.88,
-        "consistency_score": 162.82
+        "account_value": 435449.62,
+        "month_roi": 178.11,
+        "month_pnl": 304479.1,
+        "week_roi": 45.68,
+        "all_time_roi": 1036.43,
+        "consistency_score": 162.56
       },
       {
         "address": "0x4e4c73d4d73219aa3c3a9d1e8eecc87cde3ac826",
@@ -1146,7 +1150,7 @@
         "account_value": 164696.73,
         "month_roi": 433.37,
         "month_pnl": 99782.57,
-        "week_roi": 1992.45,
+        "week_roi": 2151.16,
         "all_time_roi": 433.37,
         "consistency_score": 160.99
       }
@@ -1154,89 +1158,79 @@
     "notable_positions": [
       {
         "trader": "0x7539...5384",
-        "month_roi_pct": 823.37,
+        "month_roi_pct": 810.29,
         "coin": "BTC",
         "side": "LONG",
-        "notional_usd": 2495025.0,
+        "notional_usd": 2506100.0,
         "entry_px": 49823.4,
-        "unrealized_pnl": 3851.52,
+        "unrealized_pnl": 14926.52,
         "leverage": 40.0
       },
       {
         "trader": "0xe123...142c",
-        "month_roi_pct": 557.25,
+        "month_roi_pct": 548.63,
         "coin": "BTC",
         "side": "SHORT",
-        "notional_usd": 2408932.67,
+        "notional_usd": 2419625.52,
         "entry_px": 48443.5,
-        "unrealized_pnl": -70333.14,
+        "unrealized_pnl": -81025.99,
         "leverage": 20.0
       },
       {
         "trader": "0x4a00...eb7e",
-        "month_roi_pct": 475.73,
+        "month_roi_pct": 479.42,
         "coin": "BTC",
         "side": "LONG",
-        "notional_usd": 1994854.32,
+        "notional_usd": 2003709.15,
         "entry_px": 47391.6,
-        "unrealized_pnl": 100295.06,
+        "unrealized_pnl": 109149.89,
         "leverage": 31.0
       },
       {
+        "trader": "0x220e...eff9",
+        "month_roi_pct": 300.86,
+        "coin": "BTC",
+        "side": "LONG",
+        "notional_usd": 751830.0,
+        "entry_px": 49763.0,
+        "unrealized_pnl": 5384.23,
+        "leverage": 20.0
+      },
+      {
         "trader": "0x91fd...9841",
-        "month_roi_pct": 178.55,
+        "month_roi_pct": 178.11,
         "coin": "BTC",
         "side": "SHORT",
-        "notional_usd": 516119.87,
-        "entry_px": 49674.7,
-        "unrealized_pnl": -2334.83,
+        "notional_usd": 518410.84,
+        "entry_px": 49706.6,
+        "unrealized_pnl": -4295.8,
         "leverage": 8.0
       },
       {
-        "trader": "0x220e...eff9",
-        "month_roi_pct": 302.21,
-        "coin": "BTC",
-        "side": "LONG",
-        "notional_usd": 499005.0,
-        "entry_px": 49646.1,
-        "unrealized_pnl": 2543.39,
-        "leverage": 20.0
-      },
-      {
         "trader": "0xfa14...aade",
-        "month_roi_pct": 188.08,
+        "month_roi_pct": 186.75,
         "coin": "SOL",
         "side": "SHORT",
-        "notional_usd": 205894.06,
+        "notional_usd": 207448.43,
         "entry_px": 58.9255,
-        "unrealized_pnl": -5474.27,
+        "unrealized_pnl": -7028.63,
         "leverage": 20.0
       },
       {
-        "trader": "0x0c23...f0d1",
-        "month_roi_pct": 196.59,
-        "coin": "BTC",
-        "side": "SHORT",
-        "notional_usd": 152578.76,
-        "entry_px": 49057.0,
-        "unrealized_pnl": -2579.14,
-        "leverage": 40.0
-      },
-      {
         "trader": "0x220e...eff9",
-        "month_roi_pct": 302.21,
+        "month_roi_pct": 300.86,
         "coin": "ETH",
         "side": "LONG",
-        "notional_usd": 145735.53,
-        "entry_px": 1541.11,
-        "unrealized_pnl": 5108.57,
+        "notional_usd": 147133.28,
+        "entry_px": 1541.32,
+        "unrealized_pnl": 6003.36,
         "leverage": 20.0
       }
     ]
   },
   "news": {
     "status": "ok",
-    "timestamp": 1798393074,
+    "timestamp": 1798394969,
     "alert_level": "NORMAL",
     "sentiment_score": 0.0,
     "veto_longs": false,
@@ -1309,7 +1303,7 @@
   },
   "stocks": {
     "status": "ok",
-    "timestamp": 1798393074,
+    "timestamp": 1798394970,
     "sectors": [
       {
         "id": "CHIPS_AI",
