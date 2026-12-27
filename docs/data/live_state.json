@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798333481,
+  "generated_at": 1798336848,
   "challenge": {
     "start_iso": "2026-12-24T18:20:00Z",
     "day": 3,
@@ -52,56 +52,56 @@
       "total_fees": 0.0,
       "daily_halted": false,
       "total_halted": false,
-      "cycles_run": 84,
+      "cycles_run": 85,
       "win_rate_pct": 0.0,
       "closed_trades_count": 0,
-      "updated_at": 1798333474
+      "updated_at": 1798336830
     },
     "prices": {
       "BTCUSDT": {
-        "price": 49210.5,
+        "price": 49296.5,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "ETHUSDT": {
-        "price": 1576.25,
+        "price": 1580.35,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "SOLUSDT": {
-        "price": 59.6735,
+        "price": 59.8065,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "BNBUSDT": {
-        "price": 466.065,
+        "price": 466.87,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "XRPUSDT": {
-        "price": 0.799805,
+        "price": 0.802695,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "DOGEUSDT": {
-        "price": 0.04854,
+        "price": 0.048604,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "AVAXUSDT": {
-        "price": 5.7138,
+        "price": 5.7435,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
       },
       "LINKUSDT": {
-        "price": 7.77815,
+        "price": 7.80485,
         "change_24h_pct": 0.0,
         "volume_24h_usd": 0.0,
         "source": "hyperliquid"
@@ -110,6 +110,83 @@
     "open_positions": [],
     "trade_history": [],
     "agent_logs": [
+      {
+        "id": 2474,
+        "ts": 1798336840,
+        "agent": "ANALYST",
+        "level": "INFO",
+        "message": "Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney)."
+      },
+      {
+        "id": 2473,
+        "ts": 1798336840,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "LINKUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 2472,
+        "ts": 1798336840,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "AVAXUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 2471,
+        "ts": 1798336840,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "DOGEUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 2470,
+        "ts": 1798336840,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "XRPUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 2469,
+        "ts": 1798336840,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "BNBUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 2468,
+        "ts": 1798336840,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "SOLUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 2467,
+        "ts": 1798336840,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "ETHUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 2466,
+        "ts": 1798336840,
+        "agent": "FILTER",
+        "level": "REJECT",
+        "message": "BTCUSDT descartado: Fuera de ventana horaria UTC configurada"
+      },
+      {
+        "id": 2465,
+        "ts": 1798336840,
+        "agent": "NEWS_SENTINEL",
+        "level": "INFO",
+        "message": "Alerta macro/cripto: NORMAL (sentimiento +0.00, 0 titulares)."
+      },
+      {
+        "id": 2464,
+        "ts": 1798336840,
+        "agent": "SCOUT",
+        "level": "INFO",
+        "message": "Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK)."
+      },
       {
         "id": 2463,
         "ts": 1798333480,
@@ -449,83 +526,6 @@
       {
         "id": 2415,
         "ts": 1798325113,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "XRPUSDT descartado: Fuera de ventana horaria UTC configurada"
-      },
-      {
-        "id": 2414,
-        "ts": 1798325113,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "BNBUSDT descartado: Fuera de ventana horaria UTC configurada"
-      },
-      {
-        "id": 2413,
-        "ts": 1798325113,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "SOLUSDT descartado: Fuera de ventana horaria UTC configurada"
-      },
-      {
-        "id": 2412,
-        "ts": 1798325113,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "ETHUSDT descartado: Fuera de ventana horaria UTC configurada"
-      },
-      {
-        "id": 2411,
-        "ts": 1798325113,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "BTCUSDT descartado: Fuera de ventana horaria UTC configurada"
-      },
-      {
-        "id": 2410,
-        "ts": 1798325113,
-        "agent": "NEWS_SENTINEL",
-        "level": "INFO",
-        "message": "Alerta macro/cripto: NORMAL (sentimiento +0.00, 8 titulares)."
-      },
-      {
-        "id": 2409,
-        "ts": 1798325113,
-        "agent": "SCOUT",
-        "level": "INFO",
-        "message": "Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK)."
-      },
-      {
-        "id": 2408,
-        "ts": 1798323267,
-        "agent": "ANALYST",
-        "level": "INFO",
-        "message": "Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney)."
-      },
-      {
-        "id": 2407,
-        "ts": 1798323267,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "LINKUSDT descartado: Fuera de ventana horaria UTC configurada"
-      },
-      {
-        "id": 2406,
-        "ts": 1798323267,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "AVAXUSDT descartado: Fuera de ventana horaria UTC configurada"
-      },
-      {
-        "id": 2405,
-        "ts": 1798323267,
-        "agent": "FILTER",
-        "level": "REJECT",
-        "message": "DOGEUSDT descartado: Fuera de ventana horaria UTC configurada"
-      },
-      {
-        "id": 2404,
-        "ts": 1798323267,
         "agent": "FILTER",
         "level": "REJECT",
         "message": "XRPUSDT descartado: Fuera de ventana horaria UTC configurada"
@@ -871,13 +871,17 @@
       {
         "ts": 1798333474000,
         "equity": 200.0
+      },
+      {
+        "ts": 1798336830000,
+        "equity": 200.0
       }
     ]
   },
   "smart_money": {
     "status": "ok",
     "source": "hyperliquid-mainnet",
-    "timestamp": 1798333478,
+    "timestamp": 1798336833,
     "traders_scanned": 15,
     "assets": {
       "BTC": {
@@ -885,8 +889,8 @@
         "consensus_score": -0.312,
         "long_traders": 2,
         "short_traders": 4,
-        "long_notional_usd": 2952840.0,
-        "short_notional_usd": 3139775.94,
+        "long_notional_usd": 2957700.0,
+        "short_notional_usd": 3144943.61,
         "conviction": "MEDIUM"
       },
       "ETH": {
@@ -894,8 +898,8 @@
         "consensus_score": 0.034,
         "long_traders": 1,
         "short_traders": 1,
-        "long_notional_usd": 128304.73,
-        "short_notional_usd": 42372.04,
+        "long_notional_usd": 129527.01,
+        "short_notional_usd": 42486.02,
         "conviction": "LOW"
       },
       "SOL": {
@@ -904,7 +908,7 @@
         "long_traders": 0,
         "short_traders": 2,
         "long_notional_usd": 0.0,
-        "short_notional_usd": 295221.6,
+        "short_notional_usd": 229751.58,
         "conviction": "LOW"
       },
       "BNB": {
@@ -1061,9 +1065,9 @@
         "month_roi_pct": 806.35,
         "coin": "BTC",
         "side": "LONG",
-        "notional_usd": 2460700.0,
+        "notional_usd": 2464750.0,
         "entry_px": 49258.8,
-        "unrealized_pnl": -2241.72,
+        "unrealized_pnl": 1808.28,
         "leverage": 40.0
       },
       {
@@ -1071,9 +1075,9 @@
         "month_roi_pct": 615.46,
         "coin": "BTC",
         "side": "SHORT",
-        "notional_usd": 2375792.07,
+        "notional_usd": 2379702.32,
         "entry_px": 48443.5,
-        "unrealized_pnl": -37192.55,
+        "unrealized_pnl": -41102.8,
         "leverage": 20.0
       },
       {
@@ -1081,9 +1085,9 @@
         "month_roi_pct": 181.54,
         "coin": "BTC",
         "side": "SHORT",
-        "notional_usd": 509019.42,
+        "notional_usd": 509857.2,
         "entry_px": 49674.7,
-        "unrealized_pnl": 4765.62,
+        "unrealized_pnl": 3927.84,
         "leverage": 8.0
       },
       {
@@ -1091,9 +1095,9 @@
         "month_roi_pct": 291.4,
         "coin": "BTC",
         "side": "LONG",
-        "notional_usd": 492140.0,
+        "notional_usd": 492950.0,
         "entry_px": 49646.1,
-        "unrealized_pnl": -4321.61,
+        "unrealized_pnl": -3511.61,
         "leverage": 20.0
       },
       {
@@ -1101,9 +1105,9 @@
         "month_roi_pct": 195.5,
         "coin": "SOL",
         "side": "SHORT",
-        "notional_usd": 263924.97,
+        "notional_usd": 198385.2,
         "entry_px": 58.7088,
-        "unrealized_pnl": -4268.46,
+        "unrealized_pnl": -3642.52,
         "leverage": 20.0
       },
       {
@@ -1111,9 +1115,9 @@
         "month_roi_pct": 204.44,
         "coin": "BTC",
         "side": "SHORT",
-        "notional_usd": 150479.68,
+        "notional_usd": 150727.35,
         "entry_px": 49057.0,
-        "unrealized_pnl": -480.05,
+        "unrealized_pnl": -727.72,
         "leverage": 40.0
       },
       {
@@ -1121,9 +1125,9 @@
         "month_roi_pct": 291.4,
         "coin": "ETH",
         "side": "LONG",
-        "notional_usd": 128304.73,
-        "entry_px": 1535.46,
-        "unrealized_pnl": 3315.96,
+        "notional_usd": 129527.01,
+        "entry_px": 1535.75,
+        "unrealized_pnl": 3662.0,
         "leverage": 20.0
       },
       {
@@ -1131,9 +1135,9 @@
         "month_roi_pct": 250.14,
         "coin": "BTC",
         "side": "SHORT",
-        "notional_usd": 104484.77,
+        "notional_usd": 104656.74,
         "entry_px": 49161.4,
-        "unrealized_pnl": -111.64,
+        "unrealized_pnl": -283.61,
         "leverage": 40.0
       },
       {
@@ -1141,9 +1145,9 @@
         "month_roi_pct": 250.14,
         "coin": "ETH",
         "side": "SHORT",
-        "notional_usd": 42372.04,
+        "notional_usd": 42486.02,
         "entry_px": 1571.11,
-        "unrealized_pnl": -136.81,
+        "unrealized_pnl": -250.79,
         "leverage": 25.0
       },
       {
@@ -1151,89 +1155,24 @@
         "month_roi_pct": 250.14,
         "coin": "SOL",
         "side": "SHORT",
-        "notional_usd": 31296.63,
+        "notional_usd": 31366.38,
         "entry_px": 59.883,
-        "unrealized_pnl": 109.66,
+        "unrealized_pnl": 39.91,
         "leverage": 20.0
       }
     ]
   },
   "news": {
     "status": "ok",
-    "timestamp": 1798333480,
+    "timestamp": 1798336834,
     "alert_level": "NORMAL",
     "sentiment_score": 0.0,
     "veto_longs": false,
-    "headlines": [
-      {
-        "title": "Can Bitcoin Sustain a Bull Market When Interest Rates Remain High? - 24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcmFqZGJsNVQwMlhfU0NPYkJoM1Q1WHNYTXNRSXB1RFFla1REd09TUTJVY2pOQ3ZETU9qSW9Ubk93Z01IdzZFN1MxWmV5TTV1LWItX05sYXNVMHA1Q2xmemQtVzl0bEJSQVUzMjRtcVFqbUJBT0pudkNYWTZveFRXX3VIV0xYc1dMNWowVVVTRnJYdHVSYnd0ak5hUFNhbk8ybjhzcnpTZEFOcjlBQjZzQVBUS0ZfbHR1ODRYaHhLV1lXdw?oc=5",
-        "pub_date": "Tue, 22 Dec 2026 20:09:00 GMT",
-        "source": "24/7 Wall St.",
-        "sentiment": "NEUTRAL",
-        "matched_keywords": []
-      },
-      {
-        "title": "Charles Schwab Sees 2027 Bitcoin Rebound but Flags Two Risks - Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdklZWk8xUEl3elNTdHVYcFdHUkNMM05kY0F1TjE2Z0dzU2Y5cE55MTdNNzk3VVZlaFJRVGZjcEZPN2lMN3BiQnQ5bUw3UGJiRlZXSlp0WUQwRUdhX29BNnZHR3RUUnlJdzZnOHlFZmc0b0lfMjQzZjRpOVJHRFF0ejNma0FiNXdnX2p0M2EtTzM1WnhQTXhXdkNiMGc2RVZCdl9nYVNIb1VoMDhRNXBJdFo4NXJqeEdZNkJIX0dKZw?oc=5",
-        "pub_date": "Wed, 23 Dec 2026 15:45:08 GMT",
-        "source": "Benzinga",
-        "sentiment": "NEUTRAL",
-        "matched_keywords": []
-      },
-      {
-        "title": "S&P 500’s Narrow Rally Faces Fresh Tests From CPI, Bank Earnings: 3 Charts To Watch This Week - Stocktwits",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMXFmYXBHcHJSZ1U1UmE3U1dSUjhqUjJsd19sdzVvdm5UWHdKZDQxQWdvdElnX2JvTUx1dEFZcXVqV29mQmxfTkFHZmpVcEdVUWtHQUo1ZW81MDc3NGpjbVNwMllMSzFDTG40OElZZ3FvZ2VCQmxYSnBHZ1Z0WGlRN2hqVlJjU05VV0RjZGRaR01RUFp6bmoxM3pXS1RrRGJRSnB5LUZJRVVMMWh0Um43NXhGYnplT05PZE4wWG5QdXY5X3hrZVhQbl9qTmxGUENZSEhENEY1QzM5cjdSVU5oSXNYanltMDc1Z29GY1Bn?oc=5",
-        "pub_date": "Sun, 20 Dec 2026 13:16:03 GMT",
-        "source": "Stocktwits",
-        "sentiment": "NEUTRAL",
-        "matched_keywords": []
-      },
-      {
-        "title": "Coinbase Crypto Market Outlook 2027: Regulation, Markets, and Technology as Key Themes—What Deserves Continued Attention - 富途牛牛",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUNwd2pPbEZHbUZOUTFWUjhsMFc1VVlydkowS1Vhc3VlQlNxazZTaGtNaHcyT0hUYWhwLUdic29XZzg3NWI5d05hdGxXNWp4OGllY2c2WW41X1hCUEJXdlg4eG5Ga0VXTEJFYXlnTGJ5QU9wcEpyMFdtUHZFa2ttMXhzOVpPNGplTDFYbjRXbWhFX0l5RlRSU2ZZVDBITXBKSks4ejdyclZxZzJKdjR1X0c0c25uUQ?oc=5",
-        "pub_date": "Wed, 23 Dec 2026 08:51:13 GMT",
-        "source": "富途牛牛",
-        "sentiment": "NEUTRAL",
-        "matched_keywords": []
-      },
-      {
-        "title": "Solana Price Forecast: SOL at $59.34, $64.76 Target in Play - TradingNEWS",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnN4dUNIcTJXV3JaeFVzZ1hKUUc2MFNycGRmcmFiNHplMkpCOGpXSDZMVlhOY3NsYWVaeERHalUwZE5FMDl0b25QNTBXcElnQVdiMFhpMnZUYTVHQXhidG1YMjNLaWU2Q0Vfdzd5QkRGN3Nld29lcWhES181SmVXNll2T0NuRXdyV2xVWmtXYWxUNFNINXl0SmVjYm5OOXpWOXBfSUZra1E2S0k?oc=5",
-        "pub_date": "Wed, 23 Dec 2026 21:36:34 GMT",
-        "source": "TradingNEWS",
-        "sentiment": "NEUTRAL",
-        "matched_keywords": []
-      },
-      {
-        "title": "Coinbase 2027 Market Outlook: Holder Returns... - ChainCatcher",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tX1dDZXlQRHlLREozeUN1OEVQNlRKaHVRcmNLajdWUzhpMVpTY0phSFo2ejAtMU5UbnFCUDZEMVZELVhsV3V3TW5IUEF2N3NFZncyQWhSc2ZESTQ?oc=5",
-        "pub_date": "Wed, 23 Dec 2026 04:38:49 GMT",
-        "source": "ChainCatcher",
-        "sentiment": "NEUTRAL",
-        "matched_keywords": []
-      },
-      {
-        "title": "Four Hawkish Fed Chiefs Lose Votes in 2027 FOMC Shakeup - Bitcoin News",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQk9WMWlCWi1yWDNfdndaQmdXem82R1JYZFY0eGQ0VWdtY1lLOF80Wks1MHMyN2JTbEN0TmV6M09kZVpHT1hWTE56TUs5RlUxY2pEV1RERXRxYnYtV0kxMmxiT2hiZHNUM0NBcG1yODd3V0lqTkFPTWtuWi1wTzlkWGF5b1hJR3RocDBmS3JCQVBPYXM?oc=5",
-        "pub_date": "Fri, 25 Dec 2026 22:00:00 GMT",
-        "source": "Bitcoin News",
-        "sentiment": "NEUTRAL",
-        "matched_keywords": []
-      },
-      {
-        "title": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price? - 24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGhVa0xxaV81b0RrelBIWDVhNjhHbmt3TVI3aFE2eVh0MlZuYVd1c3NieTZHQnhqVDFBek9RUUFtVHViRTFwaEZrNlFwbnEwVnhmVnd6bU50d2R2a2ZhQ29qM2laaVNncnRKWWJlcE5Ed0lnbURYTkxIaXllRGc4RTcwcVM2N3JRMGloZWpma3hZWmp0VmNHdk1KVF9fWVhzajM2MndZaVVmWlJnUFdwODJQRFdKeUxkRUJwakxfNzM2YkE?oc=5",
-        "pub_date": "Sat, 26 Dec 2026 16:03:00 GMT",
-        "source": "24/7 Wall St.",
-        "sentiment": "NEUTRAL",
-        "matched_keywords": []
-      }
-    ]
+    "headlines": []
   },
   "stocks": {
     "status": "ok",
-    "timestamp": 1798333481,
+    "timestamp": 1798336841,
     "sectors": [
       {
         "id": "CHIPS_AI",
@@ -1400,52 +1339,9 @@
       {
         "id": "DATA_CENTER_POWER",
         "label": "Energía & Refrigeración IA",
-        "catalyst_score": 0.208,
+        "catalyst_score": 0.0,
         "status": "ESTABLE",
-        "headlines": [
-          {
-            "title": "AI Doesn't Just Need More Power. It Needs To Waste Less Of It - Forbes",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0ZEVXRPbmw4Y1dpaWtmcnJ1anVzbS1kR0pRVjVzbG9GVEVvVHFFRTFnRDVOSzFacXZSWi11NE9HdUx4S1pCWDVtWnVNeWJ0NzNPa2t3WWRTUnNyM24xaDZHN2lrZVl1aEJ0WGo4OXFzMEs4TVRWcnhvT2hLYjBkRzRXeTJSNjZ0dlNhRTJyNkJfMkNTWmZwMV91TDUwai1YbVZFUl93X1hNaDdVeFE?oc=5",
-            "pub_date": "Mon, 21 Dec 2026 13:41:04 GMT",
-            "source": "Forbes",
-            "sentiment": "NEUTRAL",
-            "matched_keywords": []
-          },
-          {
-            "title": "A shortage of power will cut the cord on AI mania - Breakingviews",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOejZDZmpyWU9CTWMzaGFoaWEyR2pLbnFKbG5JOEZhWnNibi1nMlpsdHVHQWt6NjliNkNFVF9Na055UWpXZEIwclpfMDNNdmU5THVad2c3TW1OeU8wakROekdidlA1c1Zvc1g1T3U5WjZUMHl2Z19QaVZyVmpTWG5aRzE2cEM1aEk5VlNLb2dEMVpJc0cxWEVyYmlLR3c?oc=5",
-            "pub_date": "Tue, 22 Dec 2026 07:15:38 GMT",
-            "source": "Breakingviews",
-            "sentiment": "BULLISH",
-            "matched_keywords": [
-              "shortage"
-            ]
-          },
-          {
-            "title": "Why the future of AI depends on electricity - Qazinform",
-            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVjJnSGwzdkJmekhxZ0d4Xy1kVHRkanVMTF8tdGc3VVlHUURlNWhTZEpnZk94ZjUxb0NzaGFVZDdJaE5XcTlWc2lZN29LaENiNjhJcjY3UkdLdm96Sjl2NzVTYktyZEtvS1l3T1BhMnd0UmRVX1V6dnZHM2NlZS1WdTFya9IBgwFBVV95cUxOZmlZQ09ITDJ4T1Q3QXYtTTcydnR5T2hkRHlMc0pHN3pYNzBQTjZacndEcUxOMktqWlQyMTQtSGtDclF1VUJVd2pnR0Vrdnd0U2lnWktwWTlIRnlWelJFSWRBUXkzT0UwbjhYcUZ5c3RtbjMwcmd2ZzF2Q3EyRG0tNmVrSQ?oc=5",
-            "pub_date": "Tue, 22 Dec 2026 03:07:27 GMT",
-            "source": "Qazinform",
-            "sentiment": "NEUTRAL",
-            "matched_keywords": []
-          },
-          {
-            "title": "Dell Up 181%, Bloom 143%: Data Center Power Gap - shattered.io",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYm0wbWhEZkRPUzJUNWxLSldBY0FwSkRIQWFReUw4ZUhfVFFSUlBRNmhrMlZsT3A3MDFhMFBoYWU2aTJSMzc3V21CRlNMQzBJV1dNY1A1TU1raWs1R0s0bGtLeng0c296amw5ZHpqeEpPX1RLOVN0Y1ItRjJzLXl0UzJTTHVBVThHbFkxS0xSbw?oc=5",
-            "pub_date": "Mon, 21 Dec 2026 16:03:24 GMT",
-            "source": "shattered.io",
-            "sentiment": "NEUTRAL",
-            "matched_keywords": []
-          },
-          {
-            "title": "Amazon bets on nuclear power: The next war for AI data centers has reached the power grid - Longbridge",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJNzJRUUZLZTg5bnM0UVV5OXJtR1dtM05uMjNQS2d6cEt4aDRxb3I1TzZneXdiRVBwd0htb2VfczBwTVJVYm1iejJtcFpGa3NHQVgw?oc=5",
-            "pub_date": "Tue, 22 Dec 2026 09:05:42 GMT",
-            "source": "Longbridge",
-            "sentiment": "NEUTRAL",
-            "matched_keywords": []
-          }
-        ],
+        "headlines": [],
         "stocks": [
           {
             "ticker": "VRT",
@@ -1459,8 +1355,8 @@
             "sma50": 195.22,
             "rsi_14": 48.6,
             "trend": "DOWNTREND",
-            "catalyst_score": 0.208,
-            "composite_score": 51.2,
+            "catalyst_score": 0.0,
+            "composite_score": 45.0,
             "signal": "VIGILAR"
           },
           {
@@ -1475,8 +1371,8 @@
             "sma50": 348.78,
             "rsi_14": 49.4,
             "trend": "DOWNTREND",
-            "catalyst_score": 0.208,
-            "composite_score": 51.2,
+            "catalyst_score": 0.0,
+            "composite_score": 45.0,
             "signal": "VIGILAR"
           },
           {
@@ -1491,8 +1387,8 @@
             "sma50": 257.89,
             "rsi_14": 62.4,
             "trend": "CONSOLIDATION",
-            "catalyst_score": 0.208,
-            "composite_score": 76.2,
+            "catalyst_score": 0.0,
+            "composite_score": 70.0,
             "signal": "CATALIZADOR + TENDENCIA"
           }
         ]
@@ -1532,22 +1428,6 @@
         "signal": "CATALIZADOR + TENDENCIA"
       },
       {
-        "ticker": "CEG",
-        "name": "Constellation Energy",
-        "role": "Energía nuclear para data centers",
-        "sector": "Energía & Refrigeración IA",
-        "price_usd": 280.65,
-        "day_change_pct": -0.36,
-        "return_20d_pct": 17.87,
-        "sma20": 254.16,
-        "sma50": 257.89,
-        "rsi_14": 62.4,
-        "trend": "CONSOLIDATION",
-        "catalyst_score": 0.208,
-        "composite_score": 76.2,
-        "signal": "CATALIZADOR + TENDENCIA"
-      },
-      {
         "ticker": "MU",
         "name": "Micron",
         "role": "Memoria HBM para IA",
@@ -1580,36 +1460,20 @@
         "signal": "CATALIZADOR + TENDENCIA"
       },
       {
-        "ticker": "VRT",
-        "name": "Vertiv",
-        "role": "Refrigeración líquida & energía DC",
+        "ticker": "CEG",
+        "name": "Constellation Energy",
+        "role": "Energía nuclear para data centers",
         "sector": "Energía & Refrigeración IA",
-        "price_usd": 185.55,
-        "day_change_pct": -0.76,
-        "return_20d_pct": 3.83,
-        "sma20": 185.1,
-        "sma50": 195.22,
-        "rsi_14": 48.6,
-        "trend": "DOWNTREND",
-        "catalyst_score": 0.208,
-        "composite_score": 51.2,
-        "signal": "VIGILAR"
-      },
-      {
-        "ticker": "ETN",
-        "name": "Eaton",
-        "role": "Infraestructura eléctrica & red",
-        "sector": "Energía & Refrigeración IA",
-        "price_usd": 335.28,
-        "day_change_pct": -0.18,
-        "return_20d_pct": 2.87,
-        "sma20": 331.82,
-        "sma50": 348.78,
-        "rsi_14": 49.4,
-        "trend": "DOWNTREND",
-        "catalyst_score": 0.208,
-        "composite_score": 51.2,
-        "signal": "VIGILAR"
+        "price_usd": 280.65,
+        "day_change_pct": -0.36,
+        "return_20d_pct": 17.87,
+        "sma20": 254.16,
+        "sma50": 257.89,
+        "rsi_14": 62.4,
+        "trend": "CONSOLIDATION",
+        "catalyst_score": 0.0,
+        "composite_score": 70.0,
+        "signal": "CATALIZADOR + TENDENCIA"
       },
       {
         "ticker": "NVDA",
@@ -1654,6 +1518,38 @@
         "sma20": 1334.09,
         "sma50": 1438.66,
         "rsi_14": 47.2,
+        "trend": "DOWNTREND",
+        "catalyst_score": 0.0,
+        "composite_score": 45.0,
+        "signal": "VIGILAR"
+      },
+      {
+        "ticker": "ALB",
+        "name": "Albemarle",
+        "role": "Productor global de litio",
+        "sector": "Baterías, Litio & Almacenamiento",
+        "price_usd": 82.71,
+        "day_change_pct": 0.21,
+        "return_20d_pct": -0.27,
+        "sma20": 81.73,
+        "sma50": 87.87,
+        "rsi_14": 47.4,
+        "trend": "DOWNTREND",
+        "catalyst_score": 0.0,
+        "composite_score": 45.0,
+        "signal": "VIGILAR"
+      },
+      {
+        "ticker": "ENPH",
+        "name": "Enphase",
+        "role": "Inversores y baterías solares",
+        "sector": "Baterías, Litio & Almacenamiento",
+        "price_usd": 21.76,
+        "day_change_pct": 1.4,
+        "return_20d_pct": 0.32,
+        "sma20": 21.31,
+        "sma50": 24.83,
+        "rsi_14": 46.5,
         "trend": "DOWNTREND",
         "catalyst_score": 0.0,
         "composite_score": 45.0,
