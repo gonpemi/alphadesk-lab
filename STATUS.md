@@ -1,6 +1,6 @@
 # AlphaDesk · Reto 30 Días (Día 5/30)
 
-> Última actualización automática: **2026-12-29 14:55:43 UTC**  
+> Última actualización automática: **2026-12-29 15:38:29 UTC**  
 > Modo: **Paper Trading (sin dinero real)** · Ventana activa UTC: `(12, 20)`
 
 ## Cripto Multi-Agente (Base 200€)
@@ -12,7 +12,7 @@
 | PnL Neto | +0.00 € (+0.00%) |
 | Drawdown Actual | -0.00% |
 | Circuit Breaker | Operativo |
-| Ciclos Ejecutados | 160 |
+| Ciclos Ejecutados | 161 |
 | Trades Cerrados | 0 (Win Rate 0.0%) |
 | Comisiones Simuladas | 0.00 € |
 
@@ -27,15 +27,15 @@ _Sin posiciones abiertas en este momento._
 
 ## Últimas Decisiones de los 7 Agentes
 
+- `[2026-12-29 15:38 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
+- `[2026-12-29 15:38 UTC]` **FILTER** (REJECT): LINKUSDT descartado: Volumen insuficiente (1.01x < 1.15x)
+- `[2026-12-29 15:38 UTC]` **FILTER** (REJECT): AVAXUSDT descartado: Volumen insuficiente (0.82x < 1.15x)
+- `[2026-12-29 15:38 UTC]` **FILTER** (REJECT): DOGEUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50
+- `[2026-12-29 15:38 UTC]` **FILTER** (REJECT): XRPUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50
+- `[2026-12-29 15:38 UTC]` **FILTER** (REJECT): BNBUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50
+- `[2026-12-29 15:38 UTC]` **FILTER** (REJECT): SOLUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50
+- `[2026-12-29 15:38 UTC]` **FILTER** (REJECT): ETHUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50
+- `[2026-12-29 15:38 UTC]` **FILTER** (REJECT): BTCUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50
+- `[2026-12-29 15:38 UTC]` **NEWS_SENTINEL** (INFO): Alerta macro/cripto: NORMAL (sentimiento +0.00, 8 titulares).
+- `[2026-12-29 15:38 UTC]` **SCOUT** (INFO): Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK).
 - `[2026-12-29 14:55 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
-- `[2026-12-29 14:55 UTC]` **FILTER** (REJECT): LINKUSDT descartado: Volumen insuficiente (0.34x < 1.15x)
-- `[2026-12-29 14:55 UTC]` **FILTER** (REJECT): AVAXUSDT descartado: Volumen insuficiente (0.24x < 1.15x)
-- `[2026-12-29 14:55 UTC]` **FILTER** (REJECT): DOGEUSDT descartado: Volumen insuficiente (0.82x < 1.15x)
-- `[2026-12-29 14:55 UTC]` **FILTER** (REJECT): XRPUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50
-- `[2026-12-29 14:55 UTC]` **FILTER** (REJECT): BNBUSDT descartado: Volumen insuficiente (0.33x < 1.15x)
-- `[2026-12-29 14:55 UTC]` **FILTER** (REJECT): SOLUSDT descartado: Volumen insuficiente (0.63x < 1.15x)
-- `[2026-12-29 14:55 UTC]` **FILTER** (REJECT): ETHUSDT descartado: Volumen insuficiente (0.74x < 1.15x)
-- `[2026-12-29 14:55 UTC]` **FILTER** (REJECT): BTCUSDT descartado: Volumen insuficiente (0.76x < 1.15x)
-- `[2026-12-29 14:55 UTC]` **NEWS_SENTINEL** (INFO): Alerta macro/cripto: NORMAL (sentimiento +0.00, 8 titulares).
-- `[2026-12-29 14:55 UTC]` **SCOUT** (INFO): Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK).
-- `[2026-12-29 14:03 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
