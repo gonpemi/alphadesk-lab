@@ -1,18 +1,18 @@
 # AlphaDesk · Reto 30 Días (Día 8/30)
 
-> Última actualización automática: **2027-01-01 05:37:29 UTC**  
+> Última actualización automática: **2027-01-01 06:33:00 UTC**  
 > Modo: **Paper Trading (sin dinero real)** · Ventana activa UTC: `(12, 20)`
 
 ## Cripto Multi-Agente (Base 200€)
 
 | Métrica | Valor |
 | :--- | :--- |
-| Capital Virtual (Equity) | **193.27 €** |
+| Capital Virtual (Equity) | **192.82 €** |
 | Caja Libre | 95.88 € |
-| PnL Neto | -6.73 € (-3.36%) |
-| Drawdown Actual | -3.62% |
+| PnL Neto | -7.18 € (-3.59%) |
+| Drawdown Actual | -3.84% |
 | Circuit Breaker | Operativo |
-| Ciclos Ejecutados | 236 |
+| Ciclos Ejecutados | 237 |
 | Trades Cerrados | 4 (Win Rate 0.0%) |
 | Comisiones Simuladas | 0.45 € |
 
@@ -20,7 +20,7 @@
 
 | Activo | Lado | Entrada | Actual | Stop ATR | PnL |
 | :--- | :--- | ---: | ---: | ---: | ---: |
-| XRPUSDT | SHORT | $0.75 | $0.74 | $0.76 | +1.39 € (+1.45%) |
+| XRPUSDT | SHORT | $0.75 | $0.74 | $0.76 | +0.94 € (+0.98%) |
 
 ## Acciones Fraccionadas Paper (Base 200€)
 
@@ -29,15 +29,15 @@
 
 ## Últimas Decisiones de los 7 Agentes
 
+- `[2027-01-01 06:33 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
+- `[2027-01-01 06:33 UTC]` **FILTER** (REJECT): LINKUSDT descartado: Fuera de ventana horaria UTC configurada
+- `[2027-01-01 06:33 UTC]` **FILTER** (REJECT): AVAXUSDT descartado: Fuera de ventana horaria UTC configurada
+- `[2027-01-01 06:33 UTC]` **FILTER** (REJECT): DOGEUSDT descartado: Fuera de ventana horaria UTC configurada
+- `[2027-01-01 06:33 UTC]` **FILTER** (REJECT): BNBUSDT descartado: Fuera de ventana horaria UTC configurada
+- `[2027-01-01 06:33 UTC]` **FILTER** (REJECT): SOLUSDT descartado: Fuera de ventana horaria UTC configurada
+- `[2027-01-01 06:33 UTC]` **FILTER** (REJECT): ETHUSDT descartado: Fuera de ventana horaria UTC configurada
+- `[2027-01-01 06:33 UTC]` **FILTER** (REJECT): BTCUSDT descartado: Fuera de ventana horaria UTC configurada
+- `[2027-01-01 06:33 UTC]` **NEWS_SENTINEL** (INFO): Alerta macro/cripto: NORMAL (sentimiento +0.00, 6 titulares).
+- `[2027-01-01 06:33 UTC]` **SCOUT** (INFO): Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK).
 - `[2027-01-01 05:37 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
 - `[2027-01-01 05:37 UTC]` **FILTER** (REJECT): LINKUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2027-01-01 05:37 UTC]` **FILTER** (REJECT): AVAXUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2027-01-01 05:37 UTC]` **FILTER** (REJECT): DOGEUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2027-01-01 05:37 UTC]` **FILTER** (REJECT): BNBUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2027-01-01 05:37 UTC]` **FILTER** (REJECT): SOLUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2027-01-01 05:37 UTC]` **FILTER** (REJECT): ETHUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2027-01-01 05:37 UTC]` **FILTER** (REJECT): BTCUSDT descartado: Fuera de ventana horaria UTC configurada
-- `[2027-01-01 05:37 UTC]` **NEWS_SENTINEL** (INFO): Alerta macro/cripto: NORMAL (sentimiento +0.00, 6 titulares).
-- `[2027-01-01 05:37 UTC]` **SCOUT** (INFO): Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK).
-- `[2027-01-01 04:39 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
-- `[2027-01-01 04:39 UTC]` **FILTER** (REJECT): LINKUSDT descartado: Fuera de ventana horaria UTC configurada
