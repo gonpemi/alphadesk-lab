@@ -1,27 +1,24 @@
 # AlphaDesk · Reto 30 Días (Día 9/30)
 
-> Última actualización automática: **2027-01-02 17:38:29 UTC**  
+> Última actualización automática: **2027-01-02 18:09:41 UTC**  
 > Modo: **Paper Trading (sin dinero real)** · Ventana activa UTC: `(12, 20)`
 
 ## Cripto Multi-Agente (Base 200€)
 
 | Métrica | Valor |
 | :--- | :--- |
-| Capital Virtual (Equity) | **190.00 €** |
-| Caja Libre | 0.00 € |
-| PnL Neto | -10.00 € (-5.00%) |
-| Drawdown Actual | -5.25% |
+| Capital Virtual (Equity) | **188.51 €** |
+| Caja Libre | 188.51 € |
+| PnL Neto | -11.49 € (-5.74%) |
+| Drawdown Actual | -5.99% |
 | Circuit Breaker | Operativo |
-| Ciclos Ejecutados | 286 |
-| Trades Cerrados | 5 (Win Rate 20.0%) |
-| Comisiones Simuladas | 0.59 € |
+| Ciclos Ejecutados | 287 |
+| Trades Cerrados | 7 (Win Rate 14.3%) |
+| Comisiones Simuladas | 0.69 € |
 
-### Posiciones Cripto Abiertas (2 / 3)
+### Posiciones Cripto Abiertas (0 / 3)
 
-| Activo | Lado | Entrada | Actual | Stop ATR | PnL |
-| :--- | :--- | ---: | ---: | ---: | ---: |
-| LINKUSDT | SHORT | $6.93 | $7.01 | $7.05 | -1.14 € (-1.18%) |
-| SOLUSDT | SHORT | $56.60 | $57.31 | $57.55 | -1.21 € (-1.26%) |
+_Sin posiciones abiertas en este momento._
 
 ## Acciones Fraccionadas Paper (Base 200€)
 
@@ -30,15 +27,15 @@
 
 ## Últimas Decisiones de los 7 Agentes
 
-- `[2027-01-02 17:38 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
-- `[2027-01-02 17:38 UTC]` **FILTER** (REJECT): AVAXUSDT descartado: Volumen insuficiente (0.41x < 1.15x)
-- `[2027-01-02 17:38 UTC]` **FILTER** (REJECT): DOGEUSDT descartado: Volumen insuficiente (0.57x < 1.15x)
-- `[2027-01-02 17:38 UTC]` **FILTER** (REJECT): XRPUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50
-- `[2027-01-02 17:38 UTC]` **FILTER** (REJECT): BNBUSDT descartado: Volumen insuficiente (1.00x < 1.15x)
-- `[2027-01-02 17:38 UTC]` **FILTER** (REJECT): ETHUSDT descartado: Volumen insuficiente (1.13x < 1.15x)
-- `[2027-01-02 17:38 UTC]` **FILTER** (REJECT): BTCUSDT descartado: Volumen insuficiente (0.63x < 1.15x)
-- `[2027-01-02 17:38 UTC]` **NEWS_SENTINEL** (INFO): Alerta macro/cripto: NORMAL (sentimiento +0.00, 6 titulares).
-- `[2027-01-02 17:38 UTC]` **SCOUT** (INFO): Escaneados 8 activos líquidos (BTC, ETH, SOL, BNB, XRP, DOGE, AVAX, LINK).
-- `[2027-01-02 17:02 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
-- `[2027-01-02 17:02 UTC]` **FILTER** (REJECT): AVAXUSDT descartado: Volumen insuficiente (0.41x < 1.15x)
-- `[2027-01-02 17:02 UTC]` **FILTER** (REJECT): DOGEUSDT descartado: Volumen insuficiente (0.57x < 1.15x)
+- `[2027-01-02 18:09 UTC]` **ANALYST** (INFO): Sin señales con confluencia completa (técnica + ADX + horario + SmartMoney).
+- `[2027-01-02 18:09 UTC]` **FILTER** (REJECT): LINKUSDT descartado: Volumen insuficiente (1.01x < 1.15x)
+- `[2027-01-02 18:09 UTC]` **FILTER** (REJECT): AVAXUSDT descartado: Volumen insuficiente (0.64x < 1.15x)
+- `[2027-01-02 18:09 UTC]` **FILTER** (REJECT): DOGEUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50
+- `[2027-01-02 18:09 UTC]` **FILTER** (REJECT): XRPUSDT descartado: Volumen insuficiente (0.91x < 1.15x)
+- `[2027-01-02 18:09 UTC]` **FILTER** (REJECT): BNBUSDT descartado: Volumen insuficiente (0.83x < 1.15x)
+- `[2027-01-02 18:09 UTC]` **FILTER** (REJECT): SOLUSDT descartado: Volumen insuficiente (1.03x < 1.15x)
+- `[2027-01-02 18:09 UTC]` **FILTER** (REJECT): ETHUSDT descartado: Sin ruptura alineada con tendencia EMA200/EMA20/EMA50
+- `[2027-01-02 18:09 UTC]` **FILTER** (REJECT): BTCUSDT descartado: Volumen insuficiente (1.06x < 1.15x)
+- `[2027-01-02 18:09 UTC]` **RISK** (ACTION): Cerrado SHORT SOLUSDT (STOP_LOSS) @ 57.68 | PnL -1.88 EUR.
+- `[2027-01-02 18:09 UTC]` **RISK** (ACTION): Cerrado SHORT LINKUSDT (STOP_LOSS) @ 7.07 | PnL -1.95 EUR.
+- `[2027-01-02 18:09 UTC]` **NEWS_SENTINEL** (INFO): Alerta macro/cripto: NORMAL (sentimiento +0.00, 7 titulares).
